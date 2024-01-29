@@ -1,5 +1,5 @@
 Branches: 
-- **SOW-XX/branch-name **
+- **SOW-XX/branch-name**
 - XX refers to the statement of work number and branch-name is the Trello ticket name or sensible shortening.
 
 Commit Messages
