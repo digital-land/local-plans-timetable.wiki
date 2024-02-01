@@ -18,12 +18,15 @@ The visualisation component will be deployed via [Statically](https://statically
 
 If we decide not to move the form into the LPH repo, another option for us is to publish the component to [npm](https://www.npmjs.com/). If we decide to go for this approach, it may make sense to also publish the visualisation component to give more flexibility to LPAs.
 
+## GDS Components
+
+We'll be using [GOV.UK Frontend](https://frontend.design-system.service.gov.uk/) for styling. As we're not using Nunjucks (so we can't use the macros), we'll use the [HTML snippets](https://design-system.service.gov.uk/components/) to create React components as needed.
+
 ## Misc considerations
 
-- We'll be using [GOV.UK Frontend](https://frontend.design-system.service.gov.uk/) for styling
 - The alpha provided JSON output from the form, we'll be using CSV
 - In the interest of using standard tools, we may use [yup](https://github.com/jquense/yup) for form validation
 
 ## Testing
 
-**TBC** (likely to be a minimal unit testing approach with [Jest](https://jestjs.io/) and [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/))
+We'll be writing unit tests with [Jest](https://jestjs.io/) and [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) that will run against all PRs (and main) alongside a lint step.
