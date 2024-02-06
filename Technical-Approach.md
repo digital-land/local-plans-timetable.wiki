@@ -8,7 +8,7 @@ We'll build the components in this library using [React](https://react.dev/) (de
 
 ### Hosting
 
-As with the alpha, we'll use [Storybook](https://storybook.js.org/) to display the components we're building, with separate stories for the form and visualisation components. As the visualisation component is intended to be consumed by LPAs, this can also act as an example of the component (separate work will provide a guide for how to setup and use the visualisation, which will eventually be hosted on [Local Plans Home (LPH)](https://github.com/digital-land/local-plans-home). We'll be deploying the story book to GitHub Pages for visibility and this will be the initial home for the timetable form before it can be hosted in LPH (eventually we may decide to move the form into the LPH repo).
+As with the alpha, we'll use [Storybook](https://storybook.js.org/) to display the components we're building, with separate stories for the form and visualisation components. As the visualisation component is intended to be consumed by LPAs, this can also act as an example of the component (separate work will provide a guide for how to setup and use the visualisation, which will eventually be hosted on [Local Plans Home (LPH)](https://github.com/digital-land/local-plans-home). ~We'll be deploying the Storybook to GitHub Pages for visibility and this will be the initial home for the timetable form before it can be hosted in LPH (eventually we may decide to move the form into the LPH repo).~ The form will not be hosted on LPH as this content will be on Whitehall, we'll deploy the form to Pages instead of the Storybook.
 
 ### CDN
 
