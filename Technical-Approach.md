@@ -1,3 +1,5 @@
+**Note:** This page details initial thoughts for our approach, not all of these ideas have been kept during development
+
 This work follows from the timetable alpha: https://github.com/digital-land/plan-making
 
 ## Framework and build
