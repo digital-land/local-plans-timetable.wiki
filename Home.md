@@ -8,3 +8,4 @@ Wiki home for the Local Plans Timetable component library repository.
 ## Wrapping up
 
 - [Data quality expectations](https://github.com/digital-land/local-plans-timetable/wiki/Data-quality-expectations)
+- [Deployment process](https://github.com/digital-land/local-plans-timetable/wiki/Deployment-process)
