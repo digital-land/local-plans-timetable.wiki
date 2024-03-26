@@ -9,3 +9,4 @@ Wiki home for the Local Plans Timetable component library repository.
 
 - [Data quality expectations](https://github.com/digital-land/local-plans-timetable/wiki/Data-quality-expectations)
 - [Deployment process](https://github.com/digital-land/local-plans-timetable/wiki/Deployment-process)
+- [non-GDS Components](https://github.com/digital-land/local-plans-timetable/wiki/non-GDS-Components)
